@@ -15,7 +15,7 @@ Computer Science @ Jeju National University
 # 🚀 Projects
 | Date | Title | Description | Link |
 | :--- | :--- | :--- | :--- |
-| `Dec 2026` | New Brainer | Multi-agent personal intelligence platform for automated information discovery, knowledge management, and decision support. |
+| `Dec 2026` | New Brainer | Multi-agent personal intelligence platform for automated information discovery, knowledge management, and decision support. | [GitHub](https://github.com/uncledrew-sr/New-Brainer.git) |
 | `Jun 2026` | ChainVault DApp | Decentralized application with smart contract integration. | [GitHub](https://github.com/uncledrew-sr/ChainVault-Dapp) |
 | `Dec 2025` | AI Presentation Coach | AI-powered presentation coaching app. Integrates LLM-based slide & script generation, gaze/posture analysis, and T5-based speech disfluency detection into a unified mobile dashboard. | [GitHub](https://github.com/PptPtPt) |
 
