@@ -8,7 +8,7 @@ Computer Science @ Jeju National University
 
 # 💼 Experience
 * Executive Organizer @ [LIKELION JNU 14th](https://github.com/likelion-jejunu) `Feb 2026 - Dec 2026`
-    * Managing tech seminars and hackathons for the Jeju National University chapter.
+    * Managing tech seminars and hackathons for the Jeju chapter.
 * Undergraduate Researcher @ Intelligent Computing Lab `Mar 2025 - Feb 2026`
     * Conducted research on NLP and LLM architectures.
 
