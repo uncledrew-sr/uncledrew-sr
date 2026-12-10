@@ -23,7 +23,7 @@ Computer Science @ Jeju National University
 | Date | Title / Event | Achievement | Field | Type |
 | :--- | :--- | :--- | :--- | :--- |
 | `Dec 7, 2026` | Google Cloud AI Agent Master Camp | 🥇 Grand Prize | Agentic AI, Cloud Computing | Comp. | 
-| `Feb 26, 2026` | ICAIIC 2026 (Tokyo, Japan) | 📄 Poster Presentation | NLP, T5 Modeling | Conf. | 
+| `Feb 26, 2026` | ICAIIC 2026 (Tokyo, Japan) | 🎖️ Honorable Mention | NLP, T5 Modeling | Conf. | 
 | `Dec 18, 2025` | 한국데이터사이언스학회 동계종합학술대회 | 🎖️ Honorable Mention | CV, Edge AI | Conf. | 
 | `Dec  4, 2025` | RISE Capstone Design Result-Presentation | 🥈 Excellence Prize | NLP, T5 Modeling | Comp. | 
 | `Aug 19, 2025` | In-Jeju Challenge | 🥇 Grand Prize | Infra, BE | Comp. |
