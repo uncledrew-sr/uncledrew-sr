@@ -1,4 +1,3 @@
-Software Engineer (AI / Cloud Infra / DevOps)
 Computer Science @ Jeju National University
 
 # ✉️ Contact
